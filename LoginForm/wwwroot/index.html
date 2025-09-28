@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flare Login</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="StyleSheet.css" />
+</head>
+<body>
+    <div class="login-wrapper">
+        <img src="flare.png" alt="Flare Events Logo" class="logo">
+
+        <h2 class="title"> Member Login</h2>
+
+        <form id="loginForm">
+            <label for="username">Username</label>
+            <input type="text" id="username" placeholder="Enter username" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+            <p id="message"></p>
+        </form>
+    </div>
+
+    <script>
+        const form = document.getElementById('loginForm');
+        const msg = document.getElementById('message');
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            const u = document.getElementById('username').value;
+            const p = document.getElementById('password').value;
+
+            if (u === 'admin' && p === 'admin') {
+                msg.textContent = 'Login Success';
+                msg.style.color = '#00e676';
+            } else {
+                msg.textContent = 'Login Error';
+                msg.style.color = '#ff5252';
+            }
+        });
+    </script>
+</body>
+</html>

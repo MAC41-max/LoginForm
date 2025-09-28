@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoginForm", "LoginForm\LoginForm.csproj", "{D7328741-4909-4DD1-A335-FE6E8C124F01}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D7328741-4909-4DD1-A335-FE6E8C124F01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7328741-4909-4DD1-A335-FE6E8C124F01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7328741-4909-4DD1-A335-FE6E8C124F01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7328741-4909-4DD1-A335-FE6E8C124F01}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BB6A7B45-7740-4749-978B-BC2119E37213}
+	EndGlobalSection
+EndGlobal
